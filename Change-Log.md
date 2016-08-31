@@ -1,13 +1,22 @@
 # v0.77B
 // 150908 GAH 0.077B SID/STAR bugs are fixed and feature is re-enabled.
+
 // 150908 GAH 0.077B Besides the current navigation pack, support for three Navigraph FMS packages are added.
+
 // 150908 GAH 0.077B SID/STAR transition support is added to APT+7 pages (see KLN 90B Pilot Guide chapter 6.2 SID/STAR Procedures). Available if used with any of the Navigraph FMS packages.
+
 // 150908 GAH 0.077B Offers adding the STAR airport to the flight plan if it is not yet included (see KLN 90B Pilot Guide chapter 6.2.2 Selecting a STAR point 7).
+
 // 150908 GAH 0.077B Removes possible duplicate waypoints at the end of the SID and at the beginning of the STAR.
+
 // 150908 GAH 0.077B Maximum number of flight plan points is increased from the real life 30 to 50 to support longer SID/STARs. In later versions this might be going in the config file as parameter to support those who want to stick to the real life limitations.
+
 // 150908 GAH 0.077B Displaying UTC time on the INIT page.
+
 // 150908 GAH 0.077B ILS frequencies are added correctly for airports with add-on sceneries.
+
 // 150908 GAH 0.077B Fully qualified debug file name can be defined in the config file.
+
 // 150908 GAH 0.077B Storing only live flight plan points into the flight plan file (no garbage points at the end of each FP).
 
 # v0.76B
