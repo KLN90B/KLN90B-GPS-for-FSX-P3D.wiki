@@ -9,7 +9,9 @@ The original release annouce in english is [here](http://www.protu-154.org/forum
 
 In the eastern flightsim community, PT KLN-90B is well known and some enthusiast developed some tools and release AIRACs to be used in the PT KLN90B. In the Avsimrus wiki are more information and all tools released for the FS9 version of the KLN-90B (or simply known as PT KLN-90B).
 
-Still alive, more than a decade after, a new flighplan conversion tool was published, you can download it [here](http://www.avsimrus.com/f/fs2004-utilities-45/konverter-plana-poleta-fs2004-v-plan-kln90b-59577.html).
+Still alive, more than a decade after, a new flighplan conversion tool was published for the PT KLN-90B, you can download it [here](http://www.avsimrus.com/f/fs2004-utilities-45/konverter-plana-poleta-fs2004-v-plan-kln90b-59577.html).
+
+Another milestone was completed on March 14 of 2014 when Nick Sharmanzhinov published  the 'PT KLN-90B' source code on [Avsimrus](http://www.avsim.su/f/fsx-pribori-82/kln90-iskhodniki-53142.html). The announce on Avsim did not catch attention.
 
 # 2015 onwards
 To be updated
