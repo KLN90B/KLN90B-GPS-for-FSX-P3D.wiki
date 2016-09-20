@@ -1,3 +1,6 @@
+# v0.7/B
+// 160904 CEO 0.078B Fixed bug with Simconnect in FSX Steam Edition.
+
 # v0.77B
 // 150908 GAH 0.077B SID/STAR bugs are fixed and feature is re-enabled.
 
