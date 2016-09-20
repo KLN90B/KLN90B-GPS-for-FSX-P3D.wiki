@@ -1,4 +1,3 @@
-# 2005-2014
 This GPS was extensively used in CIS countries. Dozens of Tupolev Tu-154 and other Soviet airplanes were updated with this GPS in the nineties. So inside 'Project Tupolev' team (also known as 'PT'), Roman Petkevich (RomanPE) started to code this gauge to be used with the Project Tupolev Tu-154B2 and Tu-154M for Micrsoft Flight Simulator 2004 (FS9). 
 
 The original KLN-90B for FS9 can be found in the Project Tupolev aircrafts for FS9 (Tu-154B2, Tu-154M and Il-62M). There are some other freeware Russian projects which use the original gauge (Il-38 and Kirill Konovalov's Il-86). 
