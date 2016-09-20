@@ -14,7 +14,7 @@ Nick Sharmanzhinov obtained the code and started to make it FSX compatible in 20
 
 Another milestone was completed on March 14 of 2014 when Nick Sharmanzhinov published  the 'PT KLN-90B' source code on [Avsimrus](http://www.avsim.su/f/fsx-pribori-82/kln90-iskhodniki-53142.html). The announce on Avsim.net did not catch attention until almost a year later.
 
-Dutch Owen, FSCaptain lead programmer and an enthusiast of the KLN-90B saw the announcement of Nick on Avsim and continue to improve it.  He debugged the KLN and make it more stable. 
+Dutch Owen, FSCaptain lead programmer and an enthusiast of the KLN-90B saw the announcement of Nick on Avsim and continue to improve it.  He debugged the KLN and make it more stable. In january 2015 he started a thread on [FSDeveloper](http://www.fsdeveloper.com/forum/threads/pt-kln90b-thread.432761/#post-697949) in order to share his work on this gauge. Later in this other [Thread](http://www.fsdeveloper.com/forum/threads/the-kln90b-for-fsx-prepar3d-in-beta.432845/) he continue the project.
 
 Then in 2015 Gabor takes the source code in order to reintroduce SID/STAR feature.
 
