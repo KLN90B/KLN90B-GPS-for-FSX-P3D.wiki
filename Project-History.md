@@ -11,7 +11,12 @@ In the eastern flightsim community, PT KLN-90B is well known and some enthusiast
 
 Still alive, more than a decade after, a new flighplan conversion tool was published for the PT KLN-90B, you can download it [here](http://www.avsimrus.com/f/fs2004-utilities-45/konverter-plana-poleta-fs2004-v-plan-kln90b-59577.html).
 
-Another milestone was completed on March 14 of 2014 when Nick Sharmanzhinov published  the 'PT KLN-90B' source code on [Avsimrus](http://www.avsim.su/f/fsx-pribori-82/kln90-iskhodniki-53142.html). The announce on Avsim did not catch attention.
+Nick Sharmanzhinov obtained the code and started to make it FSX compatible in 2014. Version 1.2 of the Project Tupolev Tu-154B2 started to use this KLN, first time since FSX version of the Tu-154B2 was released in 2011.
 
-# 2015 onwards
-To be updated
+Another milestone was completed on March 14 of 2014 when Nick Sharmanzhinov published  the 'PT KLN-90B' source code on [Avsimrus](http://www.avsim.su/f/fsx-pribori-82/kln90-iskhodniki-53142.html). The announce on Avsim.net did not catch attention until almost a year later.
+
+Dutch Owen, FSCaptain lead programmer and an enthusiast of the KLN-90B saw the announcement of Nick on Avsim and continue to improve it.  He debugged the KLN and make it more stable. 
+
+Then in 2015 Gabor takes the source code in order to reintroduce SID/STAR feature.
+
+Now, in 2016, the project moves to an open source, collaborative project.
