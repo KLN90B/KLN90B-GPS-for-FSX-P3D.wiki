@@ -14,5 +14,5 @@ The packages can be installed to anywhere (maybe together with another add-on) a
     ; 1: traditional PTT database (no transitions)
     ; 2: "EADT KLN 90B" pack
     ; 3: "PSS Airbus/Boeing/Dash" pack
-; 4: "vasFMC Flight Management" pack
-NAVDIR=D:\SIM\FSX\KLN90B\DB\VASFMC ; Navigation data directory
+    ; 4: "vasFMC Flight Management" pack
+     NAVDIR=D:\SIM\FSX\KLN90B\DB\VASFMC ; Navigation data directory
