@@ -1,4 +1,4 @@
-# v0.7/B
+# v0.78B
 // 160904 CEO 0.078B Fixed bug with Simconnect in FSX Steam Edition.
 
 # v0.77B
