@@ -9,3 +9,5 @@ The goal of this project is to take the already realistic KLN90B simulation and 
 To that end some extensions to the KLN90B have been and will be introduced to make it easier to use in the FS world.  But each of these will be a configurable option that  can be turned off -- so that if desired, only the totally authentic plain vanilla KLN90B will be presented.
 
 Since this gauge came from Project Tupolev it will always support the interface to the TU-154 by exporting the nav information that the ABSU needs.  This is always automatic, no option needs to be turned on or off, and it doesn't affect navigation in non-TU-154 aircraft -- which is done by driving the default autopilot heading.
+
+Written by Dutch.
